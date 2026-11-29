@@ -2,6 +2,28 @@
 
 ## Unreleased
 
+## 1.8.2 (29 November 2026) — Hotfix: no share buttons on hidden ads, voice messages play, chats stay where you stopped reading
+
+**Fixed**
+
+- **Hidden ads no longer leave share buttons behind.** In channels and groups, an ad hidden by Block ads or the ad list left its round share button (and sometimes its name or time) floating over the next messages. A hidden ad now leaves nothing at all.
+- **Voice messages play again with "Save voice messages" on.** The switch made every voice message look like a song file without a waveform, and tapping it did not play. Voice messages now look and play as usual; the message menu still offers **Save to Music** for them.
+- **Nicegram 1.65: Save voice messages and Edit history work again.** Nicegram 1.65 went back to Telegram's own message-menu action, which the module still looked for in Nicegram's older form.
+- **Telegram Group 1.9: no Translate switches that do nothing.** This build has no Telegram translator of its own, so **Translate bar in chats**, **Translate in the message menu** and **Auto-translate** are no longer offered there.
+- **Chats no longer jump back days or weeks with Hide seen on.** Telegram's server never hears that you read a chat while Hide seen is on, so each time the app reloaded its chat list from the server, chats got their old unread place back and opened 10 to 20 days back. The app now keeps where you stopped reading on the phone and opens each chat there. Nothing is sent to the server.
+- **Momogram: Auto-translate works.** Momogram checks which chats can be translated in its own way, which the module did not recognise, so Auto-translate stayed off there.
+
+### 中文
+
+**修复**
+
+- **隐藏的广告不再留下分享按钮。** 在频道和群组中，被“屏蔽广告”或广告列表隐藏的广告会把圆形分享按钮（有时还有名字或时间）留在后面的消息上。现在隐藏的广告不会留下任何痕迹。
+- **开启“保存语音消息”后语音可以正常播放。** 该开关会让所有语音消息显示成没有波形的音乐文件，点击也无法播放。现在语音消息的外观和播放都恢复正常，消息菜单里仍可选择**保存到音乐**。
+- **Nicegram 1.65：“保存语音消息”和“编辑历史”恢复正常。** Nicegram 1.65 改回了 Telegram 原本的消息菜单操作，而模块仍按 Nicegram 旧的写法去查找。
+- **Telegram Group 1.9：不再显示无效的翻译开关。** 该版本没有 Telegram 自带的翻译功能，因此不再提供**聊天翻译栏**、**消息菜单中的翻译**和**自动翻译**。
+- **开启“隐藏已读”后聊天不再跳回几天或几周前。** 开启“隐藏已读”时 Telegram 服务器不知道你已读，所以每次应用从服务器重新加载聊天列表，聊天都会回到旧的未读位置，打开时跳到 10 到 20 天前。现在应用会在手机上记住你读到的位置，并从那里打开聊天，不会向服务器发送任何内容。
+- **Momogram：自动翻译恢复正常。** Momogram 用自己的方式判断哪些聊天可以翻译，模块之前无法识别，所以自动翻译在那里一直是关闭的。
+
 ## 1.8.1 (28 November 2026) — Hotfix: Translate and Play-blocked groups work again, Telegram 13.4 and Nicegram 1.64+
 
 **Fixed**
