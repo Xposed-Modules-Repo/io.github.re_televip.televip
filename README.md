@@ -84,7 +84,7 @@
 
 | 💎 Adds | 💵 Price |
 |---|---|
-| Encrypted cloud backup of deleted messages · live ad & scam list · unlimited kept deleted messages (free: 50 MB) · hide my number · save self-destructing media · message details · settings export, and more | **$1.99**/month · **$9.99**/6 months · **$19.99**/year · **$19.99** one year, paid once<br><sub>Card, PayPal, Apple/Google Pay, WeChat Pay or USDT (TRC20 or TON)</sub> |
+| Encrypted cloud backup of deleted messages · live ad & scam list · unlimited kept deleted messages (free: 50 MB) · hide my number · save self-destructing media · message details · settings export, and more | **$1.99**/month · **$9.99**/6 months · **$17.99**/year · **$19.99** one year, paid once<br><sub>Card, PayPal, Apple/Google Pay, WeChat Pay or USDT (TRC20 or TON)</sub> |
 
 Buy in **Re: TeleVIP → Premium** or on **[re-televip.cc](https://re-televip.cc/#pricing)**. One plan = one phone. Cancel any time, full refund within 14 days.<br>
 📄 [Terms](https://re-televip.cc/terms) · [Privacy](https://re-televip.cc/privacy) · [Refunds](https://re-televip.cc/refunds)
