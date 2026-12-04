@@ -2,6 +2,24 @@
 
 ## Unreleased
 
+## 1.8.3 (4 December 2026) — Hotfix: Telegram 13.4.1 and newer no longer close
+
+**Fixed**
+
+- **Telegram 13.4.1 and newer no longer close on start.** Telegram 13.4.1 to 13.4.4 (Play and telegram.org), and apps built on them, renamed the place where the app finds Telegram's local database, so 1.8.2 stopped with an error and Telegram closed when it started or went online. The new names are found now.
+- **Translating a chat no longer says "Translation failed".** With Local Telegram Premium on, the Translate bar asks Telegram's own translator, which can refuse an account without real Telegram Premium. When Telegram refuses or doesn't answer in time, the chat is now translated by the app's second translator instead.
+- **File sizes in albums no longer sit under the time.** On a narrow album photo, the time (with the message ID when that is on) covered the photo's file-size label. The label now moves up above the time when they would meet.
+- **Telegram 13.4.1 and newer: keeping deleted messages and the photo viewer work.** It renamed two places the app reads (the local database and opening a photo).
+
+### 中文
+
+**修复**
+
+- **Telegram 13.4.1 及更新版本启动时不再闪退。** Telegram 13.4.1 到 13.4.4（Play 版和 telegram.org 版）以及基于它们的应用改了应用查找 Telegram 本地数据库的位置，1.8.2 因此出错，Telegram 在启动或联网时闪退。现在能找到新的名称。
+- **翻译聊天时不再提示“翻译失败”。** 开启“本地 Telegram 会员”后，翻译栏会使用 Telegram 自带的翻译，而没有真正 Telegram 会员的账号可能会被拒绝。现在当 Telegram 拒绝或没有及时回应时，会改用应用的第二个翻译器来翻译聊天。
+- **相册里的文件大小不再被时间挡住。** 在较窄的相册图片上，时间（开启消息 ID 时还包括消息 ID）会挡住图片的文件大小标签。现在两者会重叠时，标签会移到时间上方。
+- **Telegram 13.4.1 及更新版本：保存已删除消息和图片查看器正常。** 该版本改动了应用读取的两个位置（本地数据库和打开图片）。
+
 ## 1.8.2 (29 November 2026) — Hotfix: no share buttons on hidden ads, voice messages play, chats stay where you stopped reading
 
 **Fixed**
