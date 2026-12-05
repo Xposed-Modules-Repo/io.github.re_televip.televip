@@ -1,6 +1,34 @@
 # Changelog
 
-## Unreleased
+## 1.8.4 (5 December 2026) — Telegram stays open, stories post again
+
+**Changed**
+
+- **Payments: Paddle is off, card payments come back through a new provider.** Paddle no longer takes payments for Re: TeleVIP. Card payments now go through a new provider, in the countries it supports; the checkout page shows the card option where it works. Alipay and WeChat Pay (via Afdian) are in verification and come later. Crypto payments (USDT, USDC, BTC, ETH, SOL, TON and TRX) work exactly as before. Subscriptions bought earlier through Paddle keep Premium until the end of the period they paid for.
+
+**Fixed**
+
+- **Forkgram Classic 13.3.1: the Re: TeleVIP row in the side menu closes the menu again** when tapped.
+- **Telegram no longer closes when a module feature fails in the background.** Work the module hands to Telegram's own threads, or runs on threads of its own, now logs a failure instead of closing the app. This is how Telegram 13.4.1 closed with 1.8.2, and Plus Messenger 13.4.3 users wrote that it still kept closing.
+- **Stories post again with Local Telegram Premium on.** Telegram let a story caption run to the Premium length of 2048 characters, the server refused anything over 200 for an account without Premium, and the story was not posted. The caption is now cut to the account's own limit, as Telegram does without Premium.
+- **iMe: settings, menus and the photo viewer work.** iMe 13.2.2 puts screens of its own between Telegram's, so the module looked in the wrong place and its settings rows, menu items and photo viewer hooks did nothing there.
+- **Labels no longer show twice.** In a Telegram app that has Re: TeleVIP patched in with LSPatch and is also turned on for it in Vector, the module started twice, so labels such as the message ID and "deleted" showed twice. Only one copy runs now.
+- **Nekogram: Hide seen keeps your read position in every chat again.** On Nekogram 13.2.2 and 13.4.1, the module could not find where Nekogram keeps a chat's read position, so with Hide seen on, channels and groups could reopen at an older message and errors showed in the log. It finds them now. Read receipts stayed blocked throughout.
+
+### 中文
+
+**变更**
+
+- **付款方式：Paddle 已停用，银行卡付款通过新的支付服务商恢复。** Paddle 不再为 Re: TeleVIP 收款。银行卡付款现在通过新的支付服务商进行，仅限其支持的国家/地区，付款页面会在可用的地方显示银行卡选项。支付宝和微信支付（通过爱发电）正在审核中，稍后开放。加密货币付款（USDT、USDC、BTC、ETH、SOL、TON 和 TRX）完全不变。之前通过 Paddle 购买的订阅在已付费期间结束前仍然有效。
+
+**修复**
+
+- **Forkgram Classic 13.3.1：点按侧边菜单中的 Re: TeleVIP 一行后，菜单会再次正常关闭。**
+- **模块功能在后台出错时 Telegram 不再闪退。** 模块交给 Telegram 自身线程或在自己线程中运行的任务出错时，现在只记录日志，不会让应用关闭。1.8.2 在 Telegram 13.4.1 上闪退就是这个原因，也有 Plus Messenger 13.4.3 用户反馈仍会闪退。
+- **开启“本地 Telegram 高级版”后可以正常发布动态。** Telegram 允许动态说明写到高级版的 2048 个字符，而服务器对没有高级版的账号只接受 200 个字符以内，超过就拒绝，动态因此发不出去。现在说明会按账号自己的上限截断，与没有高级版时的 Telegram 一致。
+- **iMe：设置、菜单和图片查看器恢复正常。** iMe 13.2.2 在 Telegram 的界面之间加入了自己的一层，模块因此找错了位置，设置项、菜单项和图片查看器在那里都不起作用。
+- **标签不再重复显示。** 在用 LSPatch 内置了 Re: TeleVIP、同时又在 Vector 中启用了模块的 Telegram 应用里，模块会启动两次，消息 ID、“已删除”等标签会显示两遍。现在只会运行一份。
+- **Nekogram：开启“隐藏已读”后，每个聊天都会再次保留阅读位置。** 在 Nekogram 13.2.2 和 13.4.1 上，模块找不到 Nekogram 保存聊天阅读位置的地方，因此开启“隐藏已读”时，频道和群组可能会回到较早的消息，日志里也会出现错误。现在已能正确找到。已读回执始终保持屏蔽。
 
 ## 1.8.3 (4 December 2026) — Hotfix: Telegram 13.4.1 and newer no longer close
 
