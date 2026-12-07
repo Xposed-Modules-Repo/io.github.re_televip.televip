@@ -1,5 +1,41 @@
 # Changelog
 
+## 1.9 (7 December 2026) — Major release: hide any bottom bar tab, export all chats, 4 more supported apps, Momogram and iMe work again
+
+**Added**
+
+- **Four more supported apps: Nicegram, iMe, Turrit and XPlus.** They are now on the supported-apps list (in the app, the README and the website) and checked against every new version each week, like Telegram, Nekogram and Momogram, so a breakage is caught and fixed sooner.
+- **Premium: export all chats.** Settings → Deleted messages and backups → Export all chats saves every chat of every account on this phone to one ZIP file: a page for each chat that opens in any browser (with a list of all chats), and the same messages as JSON. It includes the messages this phone has loaded; media shows as a placeholder.
+- **Hide any bottom bar tab.** Settings → Interface → Hide tabs lists the tabs of the bottom bar by their own names (in Telegram 12 and newer, and clients built on it, such as Nekogram's News tab). Tick the ones to hide; the other tabs share the room. At least one tab stays. The app's own tab settings keep working: a tab the app hides (News, Calls, or Nekogram's "hide News") is never shown by this, and turning on a tab in the app's settings doesn't bring back one you hid here. Tabs the app hides itself are listed too, marked "hidden by the app now": tick one and it stays hidden for good, even when the app shows it later.
+
+**Fixed**
+
+- **"Always show Downloads" opens Downloads again.** On Nekogram 13.2.2 and 13.4.1, the Downloads button in the chat list opened the Links tab of search. Nekogram leaves out one of Telegram's search tabs, so the tab Telegram opens by its place in the row was the wrong one. The button now opens the tab named Downloads. Changing the app language no longer needs to be done to get around it.
+- **Momogram 13.4.3 and 13.4.4: every feature works again.** Momogram renamed the place the module reads chats and topics from, so features that need them did nothing. They are found again.
+- **iMe web 13.4.4: keeping deleted messages, download speed and the local database work.** iMe changed how it marks messages deleted, starts downloads and opens its database, so those features did nothing and some showed errors. Hiding stories, read positions and your own account ID are found again too.
+- **"Go to First Message" works in every chat.** In private chats and small groups it stopped at "Message not found"; it now jumps to the first message by date. On Telegram 13.4 and newer, tapping "Go to First Message" or "To The Message" in the chat menu did nothing; both work again.
+- **Turrit and XPlus: features that missed on the newest versions work again.**
+- **Plus 13.4.3: every feature works again.** Plus changed how it opens its message database, so features that need it (such as keeping deleted messages) did nothing. It is found again.
+- **Features no longer go missing after a phone restart.** If the phone lost power or was restarted while an app first started after an update, most features could stay off in that app until its data was cleared. The module now notices the damaged file and reads the app again.
+
+### 中文
+
+**新增**
+
+- **新增 4 个支持的应用：Nicegram、iMe、Turrit 和 XPlus。** 它们已加入支持应用列表（应用内、README 和网站），并且每周针对每个新版本进行检查，与 Telegram、Nekogram 和 Momogram 一样，问题能更早发现和修复。
+- **高级版：导出全部聊天。** 设置 → 已删除消息与备份 → 导出全部聊天，会把本机所有账号的全部聊天保存为一个 ZIP 文件：每个聊天一个可用任意浏览器打开的网页（附所有聊天的列表），另附相同内容的 JSON。仅包含本机已加载过的消息，媒体以占位文字显示。
+- **可隐藏底栏中的任意标签。** 设置 → 界面 → 隐藏标签 会按底栏标签自己的名称列出它们（Telegram 12 及更新版本，以及基于它的客户端，例如 Nekogram 的“新闻”标签）。勾选要隐藏的标签，其余标签会占满空间。至少保留一个标签。应用自己的标签设置照常有效：应用隐藏的标签（新闻、通话，或 Nekogram 的“隐藏新闻”）不会因此显示出来，在应用设置中打开某个标签，也不会让你在这里隐藏的标签重新出现。应用自己隐藏的标签也会列出，并标注“当前已被应用隐藏”：勾选后它会一直保持隐藏，即使应用以后显示它也一样。
+
+**修复**
+
+- **“始终显示下载”会再次打开“下载”。** 在 Nekogram 13.2.2 和 13.4.1 上，聊天列表中的“下载”按钮打开的是搜索里的“链接”标签页。Nekogram 去掉了 Telegram 的一个搜索标签页，Telegram 按位置打开的标签页因此错位。现在按钮会打开名为“下载”的标签页，不再需要通过切换应用语言来绕过。
+- **Momogram 13.4.3 和 13.4.4：所有功能恢复正常。** Momogram 更改了模块读取聊天和话题的位置，需要这些信息的功能因此不起作用。现在已能重新找到。
+- **iMe 网页版 13.4.4：保留已删除消息、下载速度和本地数据库恢复正常。** iMe 改变了标记消息已删除、开始下载和打开数据库的方式，这些功能因此不起作用，部分还会报错。隐藏动态、阅读位置和你自己的账号 ID 也已重新找到。
+- **“跳转到第一条消息”在所有聊天中可用。** 在私聊和小群组中它会停在“未找到消息”，现在按日期跳到第一条消息。在 Telegram 13.4 及更新版本上，点击聊天菜单中的“跳转到第一条消息”或“跳转到消息”没有反应，现在两者都已恢复。
+- **Turrit 和 XPlus：在最新版本上失效的功能恢复正常。**
+- **Plus 13.4.3：所有功能恢复正常。** Plus 更改了打开消息数据库的方式，需要它的功能（例如保留已删除消息）因此不起作用。现在已能重新找到。
+- **手机重启后功能不再丢失。** 如果应用更新后首次启动时手机断电或重启，该应用中的大部分功能可能一直失效，直到清除其数据。现在模块会发现损坏的文件并重新读取应用。
+
 ## 1.8.4 (5 December 2026) — Telegram stays open, stories post again
 
 **Changed**
