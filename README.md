@@ -178,6 +178,12 @@ Every app is checked against its new releases twice a week, and after every Re: 
   <td align="center" valign="top" width="150"><img src="https://raw.githubusercontent.com/Dream1Works/Re-TeleVIP/main/.github/assets/clients/graph.png" width="56" height="56" alt=""><br><b>Graph Messenger</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fir.ilmili.telegraph" alt="newest version checked"></td>
   <td align="center" valign="top" width="150"><img src="https://raw.githubusercontent.com/Dream1Works/Re-TeleVIP/main/.github/assets/clients/entinygram.png" width="56" height="56" alt=""><br><b>EntinyGram</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fua.entaytion.entinygram" alt="newest version checked"></td>
 </tr>
+<tr>
+  <td align="center" valign="top" width="150"><img src="https://raw.githubusercontent.com/Dream1Works/Re-TeleVIP/main/.github/assets/clients/nicegram.png" width="56" height="56" alt=""><br><b>Nicegram</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fapp.nicegram" alt="newest version checked"></td>
+  <td align="center" valign="top" width="150"><img src="https://raw.githubusercontent.com/Dream1Works/Re-TeleVIP/main/.github/assets/clients/ime.png" width="56" height="56" alt=""><br><b>iMe</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fcom.iMe.android" alt="newest version checked"></td>
+  <td align="center" valign="top" width="150"><img src="https://raw.githubusercontent.com/Dream1Works/Re-TeleVIP/main/.github/assets/clients/turrit.png" width="56" height="56" alt=""><br><b>Turrit</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Forg.telegram.group" alt="newest version checked"></td>
+  <td align="center" valign="top" width="150"><img src="https://raw.githubusercontent.com/Dream1Works/Re-TeleVIP/main/.github/assets/clients/xplus.png" width="56" height="56" alt=""><br><b>XPlus</b><br><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fre-televip.cc%2Fbadge%2Fapp%2Fcom.xplus.messenger" alt="newest version checked"></td>
+</tr>
 </table>
 
 <sub>The full list: [COMPATIBILITY.md](https://github.com/Dream1Works/Re-TeleVIP/blob/main/COMPATIBILITY.md), also at the end of every release's notes. App icons belong to their respective projects and are shown only to identify them.</sub>
