@@ -26,7 +26,7 @@
 
 <a href="https://re-televip.cc"><img src="https://raw.githubusercontent.com/Dream1Works/Re-TeleVIP/main/.github/assets/website.jpg" width="820" alt="The Re: TeleVIP website, re-televip.cc"></a>
 
-<sub>Features, Premium and install guide in English, 中文 and العربية at <b><a href="https://re-televip.cc">re-televip.cc</a></b>.</sub>
+<sub>Features, Premium and install guide in 22 languages at <b><a href="https://re-televip.cc">re-televip.cc</a></b>.</sub>
 
 </div>
 
@@ -72,9 +72,14 @@
   <td align="center">Disable stories</td>
   <td align="center">Message details ⭐</td>
 </tr>
+<tr>
+  <td align="center">Hide bottom bar tabs</td>
+  <td align="center">Auto-translate chats ⭐</td>
+  <td align="center">Export all chats ⭐</td>
+</tr>
 </table>
 
-<sub>⭐ = Premium. Everything else is free. Unlock saving in restricted chats and local Telegram Premium are free from 1.7. All settings sit in <b>Re: TeleVIP Settings 🛸</b> at the top of the client's own <b>Settings</b>, in 22 languages.</sub>
+<sub>⭐ = Premium. Everything else is free. All settings sit in <b>Re: TeleVIP Settings 🛸</b> at the top of the client's own <b>Settings</b>, in 22 languages.</sub>
 
 <br>
 
@@ -84,9 +89,9 @@
 
 | 💎 Adds | 💵 Price |
 |---|---|
-| Encrypted cloud backup of deleted messages · live ad & scam list · unlimited kept deleted messages (free: 50 MB) · hide my number · save self-destructing media · message details · settings export, and more | **$1.99**/month · **$9.99**/6 months · **$17.99**/year · **$19.99** one year, paid once<br><sub>Card, PayPal, Apple/Google Pay, WeChat Pay or USDT (TRC20 or TON)</sub> |
+| Encrypted cloud backup of deleted messages · live ad & scam list · unlimited kept deleted messages (free: 50 MB) · hide my number · save self-destructing media · export all chats · auto-translate · message details · settings export, and more | **$1.99**/month · **$9.99**/6 months · **$17.99**/year<br><sub>Paid once, no auto-renewal. Crypto (USDT, USDC, BTC, ETH, SOL, TON or TRX on 8 networks), or card for the 6-month and yearly plans</sub> |
 
-Buy in **Re: TeleVIP → Premium** or on **[re-televip.cc](https://re-televip.cc/#pricing)**. One plan = one phone. Cancel any time, full refund within 14 days.<br>
+Buy in **Re: TeleVIP → Premium** or on **[re-televip.cc](https://re-televip.cc/#pricing)**. One plan = one phone, with up to 4 Telegram accounts in any number of apps. Full refund within 14 days.<br>
 📄 [Terms](https://re-televip.cc/terms) · [Privacy](https://re-televip.cc/privacy) · [Refunds](https://re-televip.cc/refunds)
 
 <br>
@@ -157,7 +162,7 @@ Buy in **Re: TeleVIP → Premium** or on **[re-televip.cc](https://re-televip.cc
 ## 📱 Supported apps
 
 The same list as in the app, live: each badge shows the newest version that passed our checks.<br>
-Every app is checked against its new releases twice a week, and after every Re: TeleVIP release.
+Every app is checked against its new releases every week, and every change to Re: TeleVIP is checked against all of them before it ships.
 
 <table>
 <tr>
