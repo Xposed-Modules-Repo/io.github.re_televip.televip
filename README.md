@@ -77,6 +77,11 @@
   <td align="center">Auto-translate chats ⭐</td>
   <td align="center">Export all chats ⭐</td>
 </tr>
+<tr>
+  <td align="center">Log in without a paid code ⭐</td>
+  <td align="center"></td>
+  <td align="center"></td>
+</tr>
 </table>
 
 <sub>⭐ = Premium. Everything else is free. All settings sit in <b>Re: TeleVIP Settings 🛸</b> at the top of the client's own <b>Settings</b>, in 22 languages.</sub>
@@ -89,7 +94,7 @@
 
 | 💎 Adds | 💵 Price |
 |---|---|
-| Encrypted cloud backup of deleted messages · live ad & scam list · unlimited kept deleted messages (free: 50 MB) · hide my number · save self-destructing media · export all chats · auto-translate · message details · settings export, and more | **$1.99**/month · **$9.99**/6 months · **$17.99**/year<br><sub>Paid once, no auto-renewal. Crypto (USDT, USDC, BTC, ETH, SOL, TON or TRX on 8 networks), or card for the 6-month and yearly plans</sub> |
+| Encrypted cloud backup of deleted messages · live ad & scam list · unlimited kept deleted messages (free: 50 MB) · hide my number · save self-destructing media · log in without a paid code · export all chats · auto-translate · message details · settings export, and more | **$1.99**/month · **$9.99**/6 months · **$17.99**/year<br><sub>Paid once, no auto-renewal. Crypto (USDT, USDC, BTC, ETH, SOL, TON or TRX on 8 networks), or card for the 6-month and yearly plans</sub> |
 
 Buy in **Re: TeleVIP → Premium** or on **[re-televip.cc](https://re-televip.cc/#pricing)**. One plan = one phone, with up to 4 Telegram accounts in any number of apps. Full refund within 14 days.<br>
 📄 [Terms](https://re-televip.cc/terms) · [Privacy](https://re-televip.cc/privacy) · [Refunds](https://re-televip.cc/refunds)
