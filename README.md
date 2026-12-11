@@ -150,9 +150,14 @@ Buy in **Re: TeleVIP → Premium** or on **[re-televip.cc](https://re-televip.cc
 
 1. Install **Re: TeleVIP** and the **LSPatch** manager.
 2. In LSPatch, tap **+**, pick your Telegram client and choose a patch mode:
-   - **Local**: LSPatch serves the module. Updating Re: TeleVIP only needs a restart of the client.
-   - **Integrated**: tick **Embed modules** → **Re: TeleVIP**. The patched app runs on its own, but every Re: TeleVIP update means patching again.
+   - **Local** (easier to keep updated): LSPatch serves the module — keep the manager and Re: TeleVIP installed.
+   - **Integrated**: tick **Embed modules** → **Re: TeleVIP**. The patched app runs on its own, with the module baked in.
 3. Patch, then install the result. In Local mode, also tick Re: TeleVIP on the client's page in LSPatch.
+4. **Play Protect** may call the patched client "unsafe" — it's signed by your LSPatch key, which Google doesn't know. Tap **More details** → **Install anyway**.
+
+**Keeping it up to date:**
+- **Re: TeleVIP**: in Local mode, install the new [APK](https://github.com/Dream1Works/Re-TeleVIP/releases/latest) like any update, then **force-stop** the client and open it again — no re-patching. In Integrated mode, patch the client again; the module is baked in.
+- **The Telegram client**: patch each new version (updates from the Play Store or the client's own updater won't install over the patched app). The newly patched version installs right over the old patched one — same key — so your sign-in and chats stay.
 
 **Newer phones with 16 KB memory pages** (many phones on Android 15 and later, Pixel 11 and newer): LSPatch 1.2 places its own library in a way these phones refuse, so the patched client closes as soon as you open it. Open the **Re: TeleVIP** app (its own icon, which shows only when LSPatch is on the phone, or **Settings** next to Re: TeleVIP in LSPatch) and tap **Fix for this phone** next to your client, then **Update** when Android asks. The client updates in place: your chats, settings and sign-in stay. The button only shows where a fix is needed, and only for clients patched with LSPatch's default key; one patched with your own keystore needs patching again once LSPatch has the fix ([LSPatch #141](https://github.com/JingMatrix/LSPatch/pull/141)).
 
