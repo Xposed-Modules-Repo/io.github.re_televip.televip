@@ -1,5 +1,35 @@
 # Changelog
 
+## 2.0 (11 December 2026) — Major release: log in without a paid code, shorter settings, block ads in more languages
+
+**Added**
+
+- **Premium: log in without a paid code.** Telegram asks some phones to pay before it sends the login code (the "SMS Fee" screen). With this on, an account slot nobody is signed in to asks for the code the way an older app does — in Telegram, on your other signed-in devices, or by a free SMS — so the fee screen does not come up. The switch sits in Settings → Downloads and connection, and a 🔑 Re: TeleVIP button on the login screen opens it while you are still signed out, with the Premium code box. One switch serves the whole subscription: turning it on in any app turns it on for every app on the phone, and it turns off by itself when the subscription ends. Takes effect after a restart.
+
+**Fixed**
+
+- **Forkgram Classic 13.3.5: the Re: TeleVIP row in the side menu works again.** This version rebuilt the drawer, renamed its adapter and moved the row's tap, so the module's row there went missing. It is found and added again, and tapping it opens Re: TeleVIP settings.
+
+**Changed**
+
+- **Block ads knows spam in more languages.** The built-in ad list now also has spam phrases in English, Russian, Ukrainian, Arabic, Persian, Hindi, Spanish, Portuguese, Turkish and Indonesian, Russian scam-trader channels, and fake Telegram and airdrop sites, beside the Chinese ad channels it had. Words written with look-alike letters from another alphabet, or with hidden characters in them, are caught too. The list holds up to 5,000 entries. A list you already saved stays as it is.
+- **Shorter settings.** Each settings card now opens and closes by tapping its title, and a closed card shows how many settings it has and how many are on. All the glass is set in one place, the Liquid glass card: one **Liquid glass** switch, now on by default, turns the glass on for Telegram and these settings together (off gives the Material You look), and one "Glass look" slider, from clear to frosted, replaces the four clarity and blur sliders for both. Rows that were two of a kind are now one: "No swipe-back" (channels, profiles), "Account creation date" (profile menu, under the name), "Deleted messages file" and "Settings file" (export or import). Shorter subtitles in every language, "Restart required" as a small tag, and Material You cards boxed like the glass ones. Turning a switch that needs a restart now asks Restart app or Later, the prompt names the app it will restart, and a switch put back to how the app started no longer asks. Search still finds every setting, and every saved setting stays as it was.
+
+### 中文
+
+**新增**
+
+- **高级版：无需付费验证码登录。** Telegram 会对部分手机在发送登录验证码前要求付费（即“短信费”界面）。开启后，无人登录的账号会以旧版应用的方式索取验证码——在 Telegram 内、在你其他已登录的设备上，或通过免费短信——因此不会再出现付费界面。开关位于 设置 → 下载与连接；登录界面上的 🔑 Re: TeleVIP 按钮可在尚未登录时打开设置，并可输入 Premium 兑换码。该开关对整个订阅生效：在任一应用中开启，即对手机上的所有应用开启；订阅结束后会自动关闭。重启后生效。
+
+**修复**
+
+- **Forkgram Classic 13.3.5：侧边菜单中的 Re: TeleVIP 条目恢复正常。** 该版本重构了侧边菜单，重命名了其适配器并改变了条目的点击方式，模块的条目因此消失。现在能重新找到并添加该条目，点击即可打开 Re: TeleVIP 设置。
+
+**变更**
+
+- **屏蔽广告能识别更多语言的垃圾信息。** 内置广告列表在原有的中文广告频道之外，新增英语、俄语、乌克兰语、阿拉伯语、波斯语、印地语、西班牙语、葡萄牙语、土耳其语和印尼语的垃圾短语、俄语“荐股”骗子频道，以及假冒 Telegram 和空投网站的条目。用其他字母表中的形近字母拼写的词、或其中夹带隐藏字符的词，也都能识别。列表最多可容纳 5000 条。已保存的列表保持不变。
+- **更简洁的设置。** 每个设置卡片现在点击标题即可展开或收起，收起的卡片会显示其中设置的项数和已开启的数量。所有玻璃效果集中在一处——“液态玻璃”卡片：一个**液态玻璃**总开关（默认开启）同时控制 Telegram 和本设置的玻璃效果（关闭则为 Material You 外观），一个“玻璃外观”滑块（从通透到磨砂）取代了原先分别用于两者的四个透明度和模糊度滑块。原先成对的行合并为一行：“禁用侧滑返回”（频道、个人资料）、“账号创建日期”（资料菜单中，名字下方）、“已删除消息文件”与“设置文件”（导出或导入）。所有语言的副标题更简短，“需要重启”改为小标签，Material You 卡片也像玻璃卡片一样加上边框。开启需要重启的开关时，现在会询问“重启应用”还是“稍后”，提示中会写明要重启的是哪个应用；开关改回应用启动时的状态则不再询问。搜索仍能找到每一项设置，已保存的设置保持不变。
+
 ## 1.9 (7 December 2026) — Major release: hide any bottom bar tab, export all chats, 4 more supported apps, Momogram and iMe work again
 
 **Added**
