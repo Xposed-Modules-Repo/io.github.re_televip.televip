@@ -1,5 +1,25 @@
 # Changelog
 
+## 2.0.1 (13 December 2026) — Translate on deleted messages fixed, Send logs
+
+**Added**
+
+- **Send logs.** Tools → Help & support has a new Send logs button. Re: TeleVIP keeps a small record of its errors and of any crash inside the app, and the button sends it to any chat or app you pick (it is also copied to the clipboard), so a problem can be looked at from what really happened.
+
+**Fixed**
+
+- **Translating a kept deleted message no longer closes the app.** In Nekogram from Google Play, tapping Translate on a message or channel post that was deleted (and kept by Show deleted messages) closed the app at once. Telegram answers an empty translation for a message it no longer has; the app now gets a normal "Translation failed" instead, and can switch to another translator. In Telegram and other apps the Translate sheet no longer stays empty for such a message.
+
+### 中文
+
+**新增**
+
+- **发送日志。** 工具 → 帮助与支持 中新增“发送日志”按钮。Re: TeleVIP 会保留一份简短的错误记录以及应用内的崩溃记录，点按即可发送到你选择的聊天或应用（同时会复制到剪贴板），方便根据实际情况排查问题。
+
+**修复**
+
+- **翻译已保留的已删除消息不再导致应用闪退。** 在 Google Play 版 Nekogram 中，对已被删除（并由“显示已删除消息”保留）的消息或频道帖子点“翻译”会立即闪退。Telegram 对已不存在的消息返回空翻译；现在应用会收到正常的“翻译失败”提示，并可切换到其他翻译器。在 Telegram 及其他应用中，此类消息的翻译窗口也不再一片空白。
+
 ## 2.0 (11 December 2026) — Major release: log in without a paid code, shorter settings, block ads in more languages
 
 **Added**
