@@ -6,7 +6,7 @@
 
 <a href="https://re-televip.cc"><img src="https://raw.githubusercontent.com/Dream1Works/Re-TeleVIP/main/.github/assets/banner.svg" width="100%" alt="Re: TeleVIP: privacy, ad blocking and more for Telegram and its forks"></a>
 
-**Privacy, ad blocking and quality-of-life features for Telegram and its forks,<br>as a Vector / Xposed module.**
+**The premium Telegram companion for tech universities and training centers.<br>Privacy, ad blocking and quality-of-life features for Telegram and its forks, as a Vector / Xposed module.**
 
 [![Release](https://img.shields.io/github/v/release/Dream1Works/Re-TeleVIP?style=flat-square&label=release&color=FFD500&labelColor=1F2430)](https://github.com/Dream1Works/Re-TeleVIP/releases/latest)
 [![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FDream1Works%2FRe-TeleVIP%2Fbadges%2Fdownloads.json&style=flat-square&labelColor=1F2430)](https://github.com/Dream1Works/Re-TeleVIP/releases)
@@ -29,6 +29,8 @@
 <sub>Features, Premium and install guide in 22 languages at <b><a href="https://re-televip.cc">re-televip.cc</a></b>.</sub>
 
 </div>
+
+**Re: TeleVIP** is a premium tech-university tool by **Dream1Works**: the Telegram companion built for training centers and technical education, licensed and paid for by cybersecurity testers. Everything it does runs on your own phone, over the messages and media you received — the same class of client-side tool as an ad blocker — and every option in it, privacy, saving or quality of life, is yours to turn on.
 
 <br>
 
@@ -94,7 +96,7 @@
 
 | 💎 Adds | 💵 Price |
 |---|---|
-| Encrypted cloud backup of deleted messages · live ad & scam list · unlimited kept deleted messages (free: 50 MB) · hide my number · save self-destructing media · log in without a paid code · export all chats · auto-translate · message details · settings export, and more | **$1.99**/month · **$9.99**/6 months · **$17.99**/year<br><sub>Paid once, no auto-renewal. Crypto (USDT, USDC, BTC, ETH, SOL, TON or TRX on 8 networks), or card for the 6-month and yearly plans</sub> |
+| Encrypted cloud backup of deleted messages · live ad & scam list · unlimited kept deleted messages (free: 50 MB) · hide my number · save self-destructing media · log in without a paid code · export all chats · auto-translate · message details · settings export, and more | **$1.99**/month · **$9.99**/6 months · **$17.99**/year<br><sub>Paid once, no auto-renewal. Crypto (USDT, USDC, BTC, ETH, SOL, TON or TRX on 8 networks), or card, PayPal, Apple Pay, Google Pay, Alipay or WeChat Pay for the 6-month and yearly plans</sub> |
 
 Buy in **Re: TeleVIP → Premium** or on **[re-televip.cc](https://re-televip.cc/#pricing)**. One plan = one phone, with up to 4 Telegram accounts in any number of apps. Full refund within 14 days.<br>
 📄 [Terms](https://re-televip.cc/terms) · [Privacy](https://re-televip.cc/privacy) · [Refunds](https://re-televip.cc/refunds)
@@ -135,6 +137,8 @@ Buy in **Re: TeleVIP → Premium** or on **[re-televip.cc](https://re-televip.cc
 <div align="left">
 
 - <b>Vector doesn't list Telegram from Google Play, or loads nothing into it?</b> Google Play can install it as a streamed ("incremental") install, which Vector does not load modules into. Use Telegram from <a href="https://telegram.org/android">telegram.org</a>, or install the same files again the normal way: copy the paths from <code>adb shell pm path org.telegram.messenger</code> to your computer with <code>adb pull</code>, then <code>adb install-multiple -r --no-incremental</code> them. Your chats and login stay. A later Play update can bring it back.
+
+- <b>Something doesn't work as expected?</b> <b>Tools → Help & support → Send logs</b> sends Re: TeleVIP's own short record of its errors and of any crash inside the app to any chat or app you pick — it is copied to the clipboard too — so a problem can be looked at from what really happened.
 
 - Updating from 1.0.x? The package name changed in 1.1.0: install the new version, uninstall the old <i>TeleVip</i> (<code>com.my.televip</code>), and enable <i>Re: TeleVIP</i> in Vector.
 
