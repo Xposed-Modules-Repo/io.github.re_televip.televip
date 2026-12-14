@@ -16,7 +16,7 @@
 
 <br>
 
-[![Download the latest APK](https://img.shields.io/badge/Download-latest%20APK-FFD500?style=for-the-badge&logo=android&logoColor=1F2430&labelColor=FFD500&color=F9C80E)](https://github.com/Dream1Works/Re-TeleVIP/releases/latest)
+[![Download the latest APK](https://img.shields.io/badge/Download-latest%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=1F2430&labelColor=3DDC84&color=F9C80E)](https://github.com/Dream1Works/Re-TeleVIP/releases/latest)
 [![Telegram channel](https://img.shields.io/badge/Telegram-channel-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Revived_TeleVIP)
 [![Website](https://img.shields.io/badge/Website-re--televip.cc-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://re-televip.cc)
 
