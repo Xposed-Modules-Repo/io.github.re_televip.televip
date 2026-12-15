@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.11 (15 December 2026) — weekly update
+
+**Fixed**
+
+- **Fewer ways for a feature to close the app.** Turning on a switch whose feature cannot start in your app's version now leaves that feature off instead of closing the app. At start-up, one feature that cannot start no longer stops the features after it. A hook that hands Telegram a value of the wrong kind (possible after Telegram reshapes a method) is now ignored and Telegram's own result is kept. The translation and voice-to-text answers always reach Telegram, even when Re: TeleVIP's part of them fails.
+
+- **Premium: the waiting card now says where a store purchase's code lands.** A purchase on our Afdian store (PayPal, Apple Pay, Google Pay, Alipay, WeChat Pay) never reaches the app's payment status by itself: Afdian sends the code to the buyer's email and shows it on the Afdian order page. While a payment is awaited, the Premium card now says so, so a store buyer knows to look there and enter the code instead of waiting for this screen to change. The checkout's store line says the same.
+
 ## 2.0.1 (13 December 2026) — Translate on deleted messages fixed, Send logs
 
 **Added**
