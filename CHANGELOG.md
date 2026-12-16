@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.1.1 (16 December 2026) — faster, lighter, ready for what's next
+
+**Changed**
+
+- **Faster server access.** Everything the app asks its server for — the update check, the Premium status, the ping — now goes out and comes back with less waiting. The app is also ready for new server-side features as they are switched on (none of your settings change).
+
+- **Lighter inside.** The parts of the app that talk to Telegram clients were rebuilt to keep working as new Telegram versions reshape their code, so features keep landing instead of waiting for each app update. A few small fixes all around.
+
+### 中文
+
+**变化**
+
+- **服务器访问更快。** 应用向服务器请求的一切——更新检查、Premium 状态、心跳——现在等待更少、返回更快。应用也已为即将开启的服务端新功能做好准备（不会改变你的任何设置）。
+
+- **内部更轻盈。** 与 Telegram 客户端对接的部分经过重构，在 Telegram 改动自身代码后依然继续工作，功能无需等待应用更新即可保持可用。另有多处小修复。
+
 ## 2.0.11 (15 December 2026) — weekly update
 
 **Fixed**
