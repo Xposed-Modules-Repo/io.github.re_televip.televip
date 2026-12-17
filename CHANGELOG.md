@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.2.0 (17 December 2026) — faster everywhere, ready for more
+
+**Changed**
+
+- **Faster Premium sign-in.** The pass your phone carries after activating Premium is now smaller to send and quicker to check, and renewing it takes one step instead of two. Premium turns on sooner after entering a code.
+- **Works in more app versions again.** The part of the app that finds each Telegram build's own code was rebuilt after Telegram reshaped it, so features keep landing in current Telegram versions instead of waiting.
+- **Lighter inside.** Less memory while Telegram runs, a quicker start, and small fixes all around.
+
+### 中文
+
+**变化**
+
+- **Premium 登录更快。** 激活 Premium 后手机保存的通行证更小、校验更快，续期也从两步变为一步。输入兑换码后 Premium 更快开启。
+- **兼容更多应用版本。** 在 Telegram 调整自身代码后，应用查找各版本对应逻辑的部分已重构，功能在新版 Telegram 中继续可用。
+- **内部更轻盈。** Telegram 运行时占用更少内存，启动更快，并有多处小修复。
+
 ## 2.1.1 (16 December 2026) — faster, lighter, ready for what's next
 
 **Changed**
