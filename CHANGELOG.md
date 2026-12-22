@@ -1,5 +1,36 @@
 # Changelog
 
+## 2.3.0 (22 December 2026) — one slider for all the glass
+
+**New**
+
+- **One slider for all the glass.** Liquid glass now has a single iOS-style slider, from clear to tinted, with a live preview that moves with your finger. Telegram's own bars and the settings tab bar follow it at once, without a restart. It replaces the separate "Tab bar glass" choice.
+
+**Changed**
+
+- **Block ads knows more spam.** The built-in list now also catches fake airdrops, "free Telegram Premium" lures and job scams, in English, Russian, Arabic and Chinese.
+
+**Fixed**
+
+- **Nicegram 1.64 and later.** A hook that newer Nicegram versions skipped works again.
+- **Nagram's newest build.** Re: TeleVIP's items in the profile menu find their place again.
+
+### 中文
+
+**新增**
+
+- **一个滑块，掌控所有玻璃。** 液态玻璃现在只有一个 iOS 风格的滑块，从通透到着色，预览随手指实时变化。Telegram 自己的栏和设置页的标签栏会立即跟着变，无需重启。它取代了单独的“标签栏玻璃”选项。
+
+**变化**
+
+- **屏蔽广告认识更多垃圾信息。** 内置列表现在还能识别虚假空投、“免费 Telegram Premium”诱饵和招聘骗局，涵盖英语、俄语、阿拉伯语和中文。
+
+**修复**
+
+- **Nicegram 1.64 及更高版本。** 新版 Nicegram 中被跳过的一个钩子恢复工作。
+- **Nagram 最新版本。** Re: TeleVIP 在个人资料菜单中的选项恢复正常。
+
+
 ## 2.2.0 (17 December 2026) — faster everywhere, ready for more
 
 **Changed**
