@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.3.1 (29 December 2026) — saving on X Plus's newest build
+
+**Fixed**
+
+- **Saving in restricted chats on X Plus.** Saving in chats that restrict it works again on X Plus's newest version (13.4.9), which had moved the code the hook looks for.
+
+### 中文
+
+**修复**
+
+- **X Plus 上在受限聊天中保存。** 在限制保存的聊天中保存内容，在 X Plus 最新版本（13.4.9）上恢复正常；该版本移动了我们挂钩所查找的代码。
+
+
 ## 2.3.0 (22 December 2026) — one slider for all the glass
 
 **New**
