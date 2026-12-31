@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.3.2 (31 December 2026) — ready for Telegram 13.5.0
+
+**Fixed**
+
+- **Telegram 13.5.0 is supported.** The new version renamed much of the code the app hooks into, so Ghost mode, Block ads, Keep deleted messages, "Ask before my number is shared" and other features stopped working there. They find their place again, and older versions work as before.
+- **Report an issue on GitHub.** The button in Help & support now opens the list of report forms instead of a blank issue.
+
+### 中文
+
+**修复**
+
+- **支持 Telegram 13.5.0。** 新版本重命名了应用所挂钩的大量代码，导致幽灵模式、屏蔽广告、保留已删除的消息、“分享我的号码前先询问”等功能在该版本上失效。现在它们已能重新找到对应位置，旧版本照常使用。
+- **在 GitHub 上报告问题。** “帮助与支持”中的按钮现在会打开反馈表单列表，而不是空白的问题页。
+
+
 ## 2.3.1 (29 December 2026) — saving on X Plus's newest build
 
 **Fixed**
